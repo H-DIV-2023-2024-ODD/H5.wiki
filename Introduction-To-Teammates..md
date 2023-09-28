@@ -5,4 +5,4 @@
 |1|Jyoti R Narvekar|Somwar peth,tilakwadi,belgaum|7204091712|Badminton,Travelling,Dance..|![8e9215c8-556a-4630-ae82-e422090d348d](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/ffe4b2ee-9cf5-41a8-a046-d7045bde9b5a)|
 |2|Basavakiran poojari|At post:kanmas Tq:aland dist:kalaburagi|9071193180|1)playing kabbadi 2)playing cricket|![IMG_20230928_204623 (1)](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/233c3402-f10b-4e7c-b45a-68b6bde6c7ba)|
 |3|Prajwall Kulagod|Mallamma nagar mudhol 587313|7353121861|Travelling|![c17cc302-0716-4592-9bc0-5e047cfc67f2](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/a583bcf2-7f3b-4720-a172-d84b1f1a02cb)|
-|4|Nakshtra Goudappanavar|----|9480365907|-----|---|
+|4|Nakshtra Goudappanavar|H.No LIG 157 mahantesh nagar belgavi|9480365907|Playing Tennis|![6e22256d-aa9e-4808-9ce8-9e1d4621e355](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/463a9c2b-fd85-477e-8bd8-d06d30759c63)|
