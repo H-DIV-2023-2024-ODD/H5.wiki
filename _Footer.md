@@ -4,9 +4,9 @@
 |1.|How much space is available for the machine?|3x3x3 ft|--|--|yes|
 |2.|Do u want the machine to work on power supply or battery?|power supply|yes|--|--|
 |3.|Do u want it to be portable or not?|no|yes|--|--|
-|4.|What is your budget?|10k|--|--|yes|
-|5.|How many types of cups do you use?|2|--|--|yes|
-|6.|Which type do you use?|paper and plastic|yes|--|--|
+|4.|What is your budget?|4k|--|--|yes|
+|5.|How many types of cups do you use?|1|--|--|yes|
+|6.|Which type do you use?|paper|yes|--|--|
 |7.|Do you want them to be segregated and crushed?|yes|--|yes|--|
 |8.|Do u want two different machines for two different materials?|no|
 |9.|How much is your average usage of cups?|100/day|--|--|yes|
