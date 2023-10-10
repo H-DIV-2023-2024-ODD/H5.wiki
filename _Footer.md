@@ -42,7 +42,7 @@ Design a semi automatic cup crushing machine to crush paper cups, it should be p
 |7.|1 machine is needed|
 |8.| weight of the machine should not exceed 3kgs|
 
-##Problem definition version 1.2 :-
+## Problem definition version 1.2 :-
 Design a semi automatic cup crushing machine to crush paper cups, it should be portable and user friendly. Machine should not exceed volume of 3 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush only one type of material of cup,20 cups each session and,100 cups per day within 4-5 sessions,Budget to build the machine should not exceed Rs.4000
 
 ## 1.5 Establish Functions
@@ -52,7 +52,7 @@ Design a semi automatic cup crushing machine to crush paper cups, it should be p
 |2.|indicate the user at the beginning and completion of the process|
 |3.|machine should turn off when not in use|
 
-##Problem definition version 1.3 :-
+## Problem definition version 1.3 :-
 Design a semi automatic cup crushing machine to crush paper cups, it should be portable and user friendly. Machine should not exceed volume of 3 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush only one type of material of cup,20 cups each session and,100 cups per day within 4-5 sessions,Budget to build the machine should not exceed Rs.4000.The machine should turn off when it is not  being used, the machine should indicate the user before beginning of the process and after the completion of the process. 
 
 
