@@ -1,4 +1,6 @@
-## 1.1 Question and Answers
+## Need statement:-
+College canteen is in need of cup crushing machine so that it crushes the cup, which can reduce the efforts of garbage collector and dump it in   waste container.
+ ## 1.1 Question and Answers
 |S.no|Question|Answer|Objective|Function|Constraint|
 |----|--------|------|---------|--------|----------|
 |1.|Purpose of the machine|crush the cups|--|yes|--|
