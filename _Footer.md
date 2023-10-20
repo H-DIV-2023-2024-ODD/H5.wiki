@@ -19,6 +19,7 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
 |14.|semiautomatic or automatic?|semiautomatic|yes|--|--|
 |15.|Should the machine be user friendly?|Yes|yes|--|--|
 |16.|do you want the machine to turn off when not in use?|yes|--|yes|--|
+|17.|where are the crushed cups stored|bin box|--|yes|--|
 
 
 ## 1.3 Identifying Client's Objectives
@@ -55,9 +56,10 @@ A semi automatic cup crushing machine used to crush paper cups, it should be por
 |1.|crushing the cups|
 |2.|indicate the user at the beginning and completion of the process|
 |3.|machine should turn off when not in use|
+|4.|the crushed cups should be stored in bin box|
 
 ## Problem definition version 1.3 :-
-A semi automatic cup crushing machine used to crush paper cups, it should be portable and user friendly. Machine should not exceed volume of 2 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush only one type of material of cup,20 cups each session and,100 cups per day within 4-5 sessions,Budget to build the machine should not exceed Rs.3500.The machine should turn off when it is not  being used, the machine should indicate the user before beginning of the process and after the completion of the process. 
+A semi automatic cup crushing machine used to crush paper cups, it should be portable and user friendly. Machine should not exceed volume of 2 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush only one type of material of cup,20 cups each session and,100 cups per day within 4-5 sessions,Budget to build the machine should not exceed Rs.3500.The machine should turn off when it is not  being used, the machine should indicate the user before beginning of the process and after the completion of the process. the machine should be hygienic i.e; it should consist of a bin box to dispose the crushed cups.
 
 
 
