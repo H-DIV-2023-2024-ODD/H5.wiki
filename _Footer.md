@@ -4,7 +4,7 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
 |S.no|Question|Answer|Objective|Function|Constraint|
 |----|--------|------|---------|--------|----------|
 |1.|Purpose of the machine|crush the cups|--|yes|--|
-|2.|How much space is available for the machine?|3x3x3 ft|--|--|yes|
+|2.|How much space is available for the machine?|2x2x2 ft|--|--|yes|
 |3.|Do u want the machine to work on power supply or battery?|power supply|yes|--|--|
 |4.|Do u want it to be portable or not?|yes|yes|--|--|
 |5.|What is your budget?|4000|--|--|yes|
