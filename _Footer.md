@@ -3,11 +3,11 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
  ## 1.1 Question and Answers
 |S.no|Question|Answer|Objective|Function|Constraint|
 |----|--------|------|---------|--------|----------|
-|1.|Purpose of the machine|crush the cups|--|yes|--|
+|1.|what is the role of the machine?|crush the cups|yes|--|--|
 |2.|How much space is available for the machine?|2x2x2 ft|--|--|yes|
 |3.|Do u want the machine to work on power supply or battery?|power supply|yes|--|--|
 |4.|Do u want it to be portable or not?|yes|yes|--|--|
-|5.|What is your budget?|4000|--|--|yes|
+|5.|What is your budget?|3500|--|--|yes|
 |6.|How many types of material of cups do you use?|1|--|--|yes|
 |7.|Which type do you use?|paper|yes|--|--|
 |8.|what should be the maximum weight of the machine?|less than 3 kg|--|--|yes|
@@ -24,10 +24,11 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
 ## 1.3 Identifying Client's Objectives
 |sl.no|objectives|
 |----|---------------------|
-|1.|Machine should work on power supply|
-|2.|Machine should be portable|
-|3.|Paper cups are used|
-|4.|Machine should be user friendly|
+|1.|the role of the machine is to crush cups|
+|2.|Machine should work on power supply|
+|3.|Machine should be portable|
+|4.|Paper cups are used|
+|5.|Machine should be user friendly|
 
 ## Problem definition version 1.1:-
 Design a semi automatic cup crushing machine to crush paper cups, it should be portable and user friendly
@@ -35,8 +36,8 @@ Design a semi automatic cup crushing machine to crush paper cups, it should be p
 ## 1.4 Identify constraints
 |sl.no|Constraints|
 |----|---------------------|
-|1.|Machine dimension 3 cubic ft|
-|2.|Cost of machine to be within 4000|
+|1.|Machine dimension 2 cubic ft|
+|2.|Cost of machine to be within 3500|
 |3.| usage of 1 type of material of cup|
 |4.| machine should be durable for 4-5 uses|
 |5.|100 cups per day should be crushed|
@@ -45,7 +46,7 @@ Design a semi automatic cup crushing machine to crush paper cups, it should be p
 |8.| weight of the machine should not exceed 3kgs|
 
 ## Problem definition version 1.2 :-
-Design a semi automatic cup crushing machine to crush paper cups, it should be portable and user friendly. Machine should not exceed volume of 3 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush only one type of material of cup,20 cups each session and,100 cups per day within 4-5 sessions,Budget to build the machine should not exceed Rs.4000
+Design a semi automatic cup crushing machine to crush paper cups, it should be portable and user friendly. Machine should not exceed volume of 2 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush only one type of material of cup,20 cups each session and,100 cups per day within 4-5 sessions,Budget to build the machine should not exceed Rs.3500
 
 ## 1.5 Establish Functions
 |sl.no|Functions|
@@ -55,7 +56,7 @@ Design a semi automatic cup crushing machine to crush paper cups, it should be p
 |3.|machine should turn off when not in use|
 
 ## Problem definition version 1.3 :-
-Design a semi automatic cup crushing machine to crush paper cups, it should be portable and user friendly. Machine should not exceed volume of 3 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush only one type of material of cup,20 cups each session and,100 cups per day within 4-5 sessions,Budget to build the machine should not exceed Rs.4000.The machine should turn off when it is not  being used, the machine should indicate the user before beginning of the process and after the completion of the process. 
+Design a semi automatic cup crushing machine to crush paper cups, it should be portable and user friendly. Machine should not exceed volume of 2 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush only one type of material of cup,20 cups each session and,100 cups per day within 4-5 sessions,Budget to build the machine should not exceed Rs.3500.The machine should turn off when it is not  being used, the machine should indicate the user before beginning of the process and after the completion of the process. 
 
 
 
