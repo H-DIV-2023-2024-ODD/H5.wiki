@@ -25,10 +25,11 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
 |sl.no|objectives|
 |----|---------------------|
 |1.|the role of the machine is to crush cups|
-|2.|Machine should work on power supply|
-|3.|Machine should be portable|
-|4.|Paper cups are used|
-|5.|Machine should be user friendly|
+|2.|the machine should be semi-automatic|
+|3.|Machine should work on power supply|
+|4.|Machine should be portable|
+|5.|Paper cups are used|
+|6.|Machine should be user friendly|
 
 ## Problem definition version 1.1:-
 Design a semi automatic cup crushing machine to crush paper cups, it should be portable and user friendly
