@@ -11,3 +11,5 @@
 |8.||the crushed material is disposed into the dustbins.|
 |9.||double beep after disposal|
 
+## function tree
+
