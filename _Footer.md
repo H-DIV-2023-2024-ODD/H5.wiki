@@ -31,7 +31,8 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
 |5.|machine should be semi-automatic |
 |6.|Machine should be user friendly|
 
-## Problem definition version A:- Design a semi automatic cup crushing machine used to crush paper cups which runs on electricity,it should be portable, hygienic and user friendly 
+## Problem definition version A:-
+ Design a semi automatic cup crushing machine used to crush paper cups which runs on electricity,it should be portable, hygienic and user friendly 
 
 ## 1.4 Identify constraints
 |sl.no|Constraints|
