@@ -27,6 +27,8 @@
 3.Indication unit
 
 ## Establishing Means Morphological Chart
+![image](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146317466/a69dbe17-e9cb-4412-b209-17e8330f10a2)
+
 
 
 ## Concept Generation
