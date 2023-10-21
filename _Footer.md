@@ -44,7 +44,7 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
 |5.|machine should have warranty of one year|
 
 ## Problem definition version B :-
-To design a semi automatic cup crushing machine used to crush paper cups which runs on electricity ,it should be portable,hygienic and user friendly. Machine should have dimension of 2 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush 20 cups each session Budget to build the machine should not exceed Rs.3500 and should have a warranty for one year
+Design a semi automatic cup crushing machine used to crush paper cups which runs on electricity ,it should be portable,hygienic and user friendly. Machine should have dimension of 2 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush 20 cups each session Budget to build the machine should not exceed Rs.3500 and should have a warranty for one year
 
 ## 1.5 Establish Functions
 |sl.no|Functions|
