@@ -11,6 +11,29 @@
 |8.||the crushed material is disposed into the dustbins.|
 |9.||double beep after disposal|
 
+
 ## function tree
+![WhatsApp Image 2023-10-21 at 12 36 37 PM](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/df4b0de8-2413-4d8c-97b3-66dd2d9808ab)
+
+## Functional Clustering
+![WhatsApp Image 2023-10-21 at 1 08 44 PM](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/9539f240-8d2e-46ee-89af-5dfd73af0f8a)
+
+
+## Subsystems Identified
+1.Crushing Unit 
+2.Sensing Unit
+3.Indication unit
+
+## Establishing Means Morphological Chart
+
+
+## Concept Generation
+### Concept 1:
+### Concept 2:
+###  Concept 3: 
+###  Concept 4:
+###  Concept 5.
+
+
 
 
