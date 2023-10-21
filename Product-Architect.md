@@ -20,9 +20,10 @@
 
 
 ## Subsystems Identified
-|1.Crushing Unit|
-|2.Sensing Unit|
-|3.Indication unit|
+1.Crushing Unit
+2.Sensing Unit
+
+3.Indication unit
 
 ## Establishing Means Morphological Chart
 
