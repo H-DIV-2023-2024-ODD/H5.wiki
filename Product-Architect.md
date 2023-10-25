@@ -13,18 +13,12 @@
 
 
 ## function tree
-![WhatsApp Image 2023-10-21 at 12 36 37 PM](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/df4b0de8-2413-4d8c-97b3-66dd2d9808ab)
+![WhatsApp Image 2023-10-25 at 10 21 15 AM](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/957afaea-04ae-4455-8bd6-eef00a607365)
 
-## Functional Clustering
-![WhatsApp Image 2023-10-21 at 1 08 44 PM](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/9539f240-8d2e-46ee-89af-5dfd73af0f8a)
+## Clustering of Functions
+![WhatsApp Image 2023-10-25 at 10 51 10 AM](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/bd00dfe2-8200-46e8-a3e5-aa4ecc569f50)
 
 
-## Subsystems Identified
-1.Crushing Unit
-
-2.Sensing Unit
-
-3.Indication unit
 
 ## Establishing Means Morphological Chart
 ![image](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146317466/a69dbe17-e9cb-4412-b209-17e8330f10a2)
