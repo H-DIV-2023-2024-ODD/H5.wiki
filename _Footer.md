@@ -8,16 +8,14 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
 |3.|what is the budget of machine?|3500|—-|—-|yes|
 |4.| What should be the maximum weight of the machine?|less than 3kg|—-|—-|yes|
 |5.|Which type of cups do u use?|Paper|yes|—-|—-|
-|6.|What are additional objective of the machine?|machine should be portable and hygienic|yes|—-|—-|
+|6.|Do you want the machine to be portable or non-portable?|machine should be portable|yes|—-|—-|
 |7.|how many cups will be crushed in one session|20|—-|—-|yes|
 |8.|What other features are expected?|It should have a indicator to signal process beginning,completion|--|yes|--|
-|9.|should the machine run on electricity?|yes|yes|--|—-|
-|10.|do you want the machine to turn off when not in use?|yes|--|yes|—-|
-|11.| where should the crushed cups be stored?|bin box|—-|yes|—-|
-|12.|semi automatic or automatic?|semi automatic|yes|—-|—-|
-|13.|what about warranty?|one year|—-|—-|yes|
-|14.|what material should the machine be made of|acrylic sheet|
-|15.|Should the machine be user friendly?|Yes|yes|--|--|
+|9.|do you want the machine to turn off when not in use?|yes|--|yes|—-|
+|10.| where should the crushed cups be stored?|bin box|—-|yes|—-|
+|11.|semi automatic or automatic?|semi automatic|yes|—-|—-||
+|12.|what material should the machine be made of|acrylic sheet|
+|13.|Should the machine be user friendly?|Yes|yes|--|--|
 
 
 
@@ -26,13 +24,12 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
 |----|---------------------|
 |1.|the role of the machine is to crush cups|
 |2.|Paper cups are used|
-|3.|machine should be portable and hygienic |
-|4.|Machine should run on electricity |
-|5.|machine should be semi-automatic |
-|6.|Machine should be user friendly|
+|3.|machine should be portable|
+|4.|machine should be semi-automatic |
+|5.|Machine should be user friendly|
 
 ## Problem definition version A :-
- Design a semi automatic cup crushing machine used to crush paper cups which runs on electricity,it should be portable, hygienic and user friendly 
+ Design an semi automatic cup crushing machine used to crush paper cups,it should be portable and user friendly 
 
 ## 1.4 Identify constraints
 |sl.no|Constraints|
@@ -41,10 +38,10 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
 |2.|Cost of machine to be within 3500|
 |3.|the weight of the machine should be under 3kg|
 |4.|Machine should crush 20 cups at one use|
-|5.|machine should have warranty of one year|
+
 
 ## Problem definition version B :-
-Design a semi automatic cup crushing machine used to crush paper cups which runs on electricity ,it should be portable,hygienic and user friendly. Machine should have dimension of 2 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush 20 cups each session Budget to build the machine should not exceed Rs.3500 and should have a warranty for one year
+Design a semi automatic cup crushing machine used to crush paper cups ,it should be portable and user friendly. Machine should have dimension of 2 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush 20 cups each session Budget to build the machine should not exceed Rs.3500 
 
 ## 1.5 Establish Functions
 |sl.no|Functions|
@@ -54,4 +51,4 @@ Design a semi automatic cup crushing machine used to crush paper cups which runs
 |3.|the crushed cups should be stored in bin box|
 
 ## Problem definition version C:-
-Design a semi automatic cup crushing machine used to crush paper cups which runs on electricity,it should be portable, hygienic and user friendly. Machine should have a dimension of 2 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush 20 cups in each session and Budget to build the machine should not exceed Rs.3500 and should have a warranty for one year .The machine should turn off when it is not  being used, the machine should indicate the user before beginning of the process and after the completion of the process. the machine should consist of a bin box to dispose the crushed cups.
+Design a semi automatic cup crushing machine used to crush paper cups ,it should be portable and user friendly. Machine should have a dimension of 2 cubic ft, the weight of the machine should not exceed 3kgs,the machine should crush 20 cups in each session and Budget to build the machine should not exceed Rs.3500 .The machine should turn off when it is not  being used, the machine should indicate the user before beginning of the process and after the completion of the process. the machine should consist of a bin box to dispose the crushed cups.
