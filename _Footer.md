@@ -4,7 +4,7 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
 |S.no|Question|Answer|Objective|Function|Constraint|
 |----|--------|------|---------|--------|----------|
 |1.|what is the role of the machine?|crush the cups|yes|--|--|
-|2.|How much space is available for the machine?|2x2x2 ft|--|--|yes|
+|2.|How much space is available for the machine?|1x1x1 ft|--|--|yes|
 |3.|what is the budget of machine?|3500|—-|—-|yes|
 |4.| What should be the maximum weight of the machine?|less than 3kg|—-|—-|yes|
 |5.|Which type of cups do u use?|Paper|yes|—-|—-|
