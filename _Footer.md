@@ -41,7 +41,7 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
 
 
 ## Problem definition version B :-
-Design a semi automatic cup crushing machine used to crush paper cups ,it should be portable and user friendly. Machine should have dimension of 1 cubic ft, the weight of the machine should not exceed 3kgs, the machine should crush 1 at a time. Budget to build the machine should not exceed Rs.3500 
+Design a semi automatic cup crushing machine used to crush paper cups ,it should be portable and user friendly. Machine should have dimension of 1 cubic ft, the weight of the machine should not exceed 3kgs, the machine should crush 1 cup at a time. Budget to build the machine should not exceed Rs.3500 
 
 ## 1.5 Establish Functions
 |sl.no|Functions|
