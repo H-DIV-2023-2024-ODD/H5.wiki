@@ -1,4 +1,6 @@
+***
 # Functions from Users and Designers perspective
+***
 |Sr.no|Functions from Users perspective|Functions from Designers perspective|
 |-----|--------------------------------|------------------------------------|
 |1.|Crushing the used cups|sensing cups|
@@ -11,18 +13,21 @@
 |8.||the crushed material is disposed into the dustbins.|
 |9.||double beep after disposal|
 
-
+***
 ## function tree
+***
 ![Screenshot 2023-11-30 205050](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/e1102dc6-3aec-40bd-9cd4-200811ba159e)
 
-
+***
 ## Clustering of Functions
+***
 
 ![WhatsApp Image 2023-11-30 at 21 09 04_a0ac954f](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/d3dfc687-2a54-49d9-8f0d-4246ab161ad6)
 
 
-
+***
 ## Establishing Means Morphological Chart
+***
 ![WhatsApp Image 2023-11-29 at 19 43 06_8393e743](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/4a3a277d-34fd-4776-bf57-df452d010b08)
 
 
