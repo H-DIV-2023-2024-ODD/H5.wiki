@@ -1,0 +1,9 @@
+# Hello Everyone
+## Group No:05
+## Mentor Name:Prof.Vijay Rayar
+|S.no|Name|Hobbies|Photo|
+|----|----|-------|-----|
+|1|Jyoti R Narvekar|Badminton,Travelling,Dance..|![a07b1f3e-dab4-4c49-959e-7fbe20213da8](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/2db789ef-41fa-47d1-8de7-610c7b889ae7)|
+|2|Basavakiran poojari|1)playing kabbadi 2)playing cricket|![IMG_20230928_204623 (3)](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/0cae3d6e-4d95-4fd8-9d62-93cc9ee55300)|
+|3|Prajwall Kulagod|Travelling|![c17cc302-0716-4592-9bc0-5e047cfc67f2](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/a583bcf2-7f3b-4720-a172-d84b1f1a02cb)|
+|4|Nakshtra Goudappanavar|Playing Tennis|![6e22256d-aa9e-4808-9ce8-9e1d4621e355](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/463a9c2b-fd85-477e-8bd8-d06d30759c63)|
