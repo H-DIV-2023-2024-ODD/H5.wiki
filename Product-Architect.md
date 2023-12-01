@@ -2,9 +2,9 @@
 |Sr.no|Functions from Users perspective|Functions from Designers perspective|
 |-----|--------------------------------|------------------------------------|
 |1.|Crushing the used cups|sensing cups|
-|2.||cups moving to containers|
-|3.||stores the cups|
-|4.||sense the quantity of cups|
+|2.||cups fall on the base|
+|3.||cups are crushed|
+|4.||the crushed material is disposed into the dustbins.|
 |5.||indication of beginning of crushing process|
 |6.||the cups are crushed|
 |7.||beep after the process completion|
@@ -13,15 +13,18 @@
 
 
 ## function tree
-![WhatsApp Image 2023-10-25 at 10 21 15 AM](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/957afaea-04ae-4455-8bd6-eef00a607365)
+![Screenshot 2023-11-30 205050](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/e1102dc6-3aec-40bd-9cd4-200811ba159e)
+
 
 ## Clustering of Functions
-![WhatsApp Image 2023-10-25 at 10 51 10 AM](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/bd00dfe2-8200-46e8-a3e5-aa4ecc569f50)
+
+![WhatsApp Image 2023-11-30 at 21 09 04_a0ac954f](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/d3dfc687-2a54-49d9-8f0d-4246ab161ad6)
 
 
 
 ## Establishing Means Morphological Chart
-![image](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146317466/a69dbe17-e9cb-4412-b209-17e8330f10a2)
+![WhatsApp Image 2023-11-29 at 19 43 06_8393e743](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/4a3a277d-34fd-4776-bf57-df452d010b08)
+
 
 
 
@@ -37,8 +40,8 @@
 ![image](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146317466/692b6c60-c91e-4e6d-93a9-3f7fcc66de7d)
  
 ###  Concept 4:
-###  Concept 5.
+![WhatsApp Image 2023-11-30 at 21 02 33_05b66c64](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/093e4532-277e-4cd5-aa30-7cfcf82d1326)
 
 
-
-
+###  Concept 5:
+![WhatsApp Image 2023-11-29 at 13 42 20_fc377b18](https://github.com/H-DIV-2023-2024-ODD/H5/assets/146155870/63118fd9-16fa-4c02-9b25-519761a0bf86)
