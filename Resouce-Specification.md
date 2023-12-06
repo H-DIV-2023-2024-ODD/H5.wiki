@@ -156,7 +156,7 @@ w7 = w8
       W8= 0.188345 kg           (Weight of Side Plate II)
 
 ***
-## Front Plate
+## Front Plate (Aluminum)
 
 V9=15cm*20cm*0.5cm
 
@@ -169,94 +169,4 @@ V9=15cm*20cm*0.5cm
 W9=0.0006*2710
 
       W9=1.626 kg           (Weight of Front Plate)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
