@@ -5,12 +5,28 @@ knowns:
 
 2.Density of Acrylic : 1180 kg/m^3
 
+W1=  V1*density = 0.06726
+
+w2=0.06431
+
+w3=0.46492
+
+w4=0.0523
+
+w5=0.0014042
+
+w6=0.006775
+
+w=w1+w2+w3+w4+w5+W6
+ =0.65696
+
+
 ## Surface I  (Acrylic sheet)
-=18cmx8cmx0.5cm
+v=18cmx8cmx0.5cm
 
 =0.18mx0.08mx0.005
 
-=7.2x10^-5 m^3   ------(1)
+      =7.2x10^-5 m^3   ------(1)
 
 =5cmx2cmx0.5cm
 
@@ -53,12 +69,6 @@ v1=0.000057 m^3
 
 =v=25x10^-6 m^3 
 
-w6 =2.5x10^-6 =0.0000025x2.710
-
-=0.006775
-
-w=w1+w2+w3+w4+w5+W6
- =0.65696
 
 ## Side Plate  (Aluminum)
 
